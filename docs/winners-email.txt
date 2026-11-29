@@ -1,0 +1,55 @@
+Northwind Makers · results · 2026-11-29
+
+THE NORTHWIND BUILD WEEKEND 2026 RESULTS ARE IN.
+
+8 entries, 3 judges, 5 criteria and $1,750 in prizes. Every score below is the judges' raw marks added up with the published weights. Nothing was rounded until the end.
+
+First place · $1,000
+
+TIDEWATCH
+
+Saltmarsh: Iris Kowal, Ben Adeyemi-Clarke
+
+80.0
+
+of 100
+
+Second place · $500
+
+PARTSBIN
+
+Spare Change: Owen Price, Ana Lima
+
+Tied with Quietroom on 76.0; placed above it on Practical value (9.0 to 6.3).
+
+76.0
+
+of 100
+
+Third place · $250
+
+QUIETROOM
+
+Low Hum: Noor Haddad, Felix Brandt, Sun Wei
+
+76.0
+
+of 100
+
+The rest of the field
+
+4th | Loanword · Kitchen Table | 68.7
+5th | Greenline · Platform 9 | 67.7
+6th | Fixit Ledger · Wrench Club | 67.5
+7th | Shelfie · Two Spoons | 66.0
+8th | Commute Poems · Night Bus | 61.5
+
+Every team gets its scorecard
+
+Each entrant gets a separate email with its own marks: every judge's score on every criterion, where it stood against the field, and what the judges wrote. You don't have to win to learn what to fix.
+
+See the full results and the maths (https://neromtoobad.github.io/podium/results.html)
+
+---
+
+Judged by Mara Lindqvist, Tomás Reyes, Priya Anand. Weights: Originality 25%, Design quality 20%, Practical value 25%, Use of the platform 15%, Execution 15%. Ties are broken on Practical value, then Originality, then by who submitted first. Results file fingerprint 0f60fa8a8df98965. Questions: judging@northwind-makers.org.

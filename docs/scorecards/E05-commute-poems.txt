@@ -1,0 +1,85 @@
+Scorecard · E05 · Northwind Build Weekend 2026
+
+COMMUTE POEMS, 8TH OF 8.
+
+For Hana Sato (Night Bus). Here is how 3 judges marked your entry, criterion by criterion.
+
+Weighted total
+
+61.5 / 100
+
+Place
+
+8th of 8
+
+4.5 points behind Shelfie in 7th.
+
+Criterion by criterion (out of 10)
+
+Originality · 25% of the total
+
+8.7
+
+ | 
+
+Mara 9 · Tomás 8 · Priya 9 · field median 6.7 · 1st in the field
+
+Design quality · 20% of the total
+
+6.7
+
+ | 
+
+Mara 7 · Tomás 6 · Priya 7 · field median 6.8 · 5th in the field
+
+Practical value · 25% of the total
+
+4.0
+
+ | 
+
+Mara 4 · Tomás 3 · Priya 5 · field median 7.7 · 8th in the field
+
+Use of the platform · 15% of the total
+
+5.3
+
+ | 
+
+Mara 5 · Tomás 6 · Priya 5 · field median 6.8 · 8th in the field
+
+Execution · 15% of the total
+
+5.7
+
+ | 
+
+Mara 6 · Tomás 5 · Priya 6 · field median 7.0 · 7th in the field
+
+What the judges wrote
+
+“Lovely writing. I'd frame the output.”
+
+Mara Lindqvist, Design lead
+
+“Generation is slow and the queue drops jobs.”
+
+Tomás Reyes, Staff engineer
+
+“Delightful, hard to see as a product.”
+
+Priya Anand, Product manager
+
+Strongest
+
+Originality, 8.7
+
+Most room to grow
+
+Practical value, 4.0
+
+See where everyone landed (https://neromtoobad.github.io/podium/results.html)
+
+---
+
+Each criterion is the mean of the judges' whole-number marks; the total is those means times the weights, times 10, rounded once at the end. Verification code 0F60FA8A-E05. Think a mark is wrong? Reply to judging@northwind-makers.org with this code.

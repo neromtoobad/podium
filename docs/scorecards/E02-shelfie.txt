@@ -1,0 +1,85 @@
+Scorecard · E02 · Northwind Build Weekend 2026
+
+SHELFIE, 7TH OF 8.
+
+For Lena Ortiz (Two Spoons). Here is how 3 judges marked your entry, criterion by criterion.
+
+Weighted total
+
+66.0 / 100
+
+Place
+
+7th of 8
+
+1.5 points behind Fixit Ledger in 6th.
+
+Criterion by criterion (out of 10)
+
+Originality · 25% of the total
+
+5.7
+
+ | 
+
+Mara 6 · Tomás 5 · Priya 6 · field median 6.7 · 7th in the field
+
+Design quality · 20% of the total
+
+7.0
+
+ | 
+
+Mara 8 · Tomás 6 · Priya 7 · field median 6.8 · 4th in the field
+
+Practical value · 25% of the total
+
+7.3
+
+ | 
+
+Mara 7 · Tomás 7 · Priya 8 · field median 7.7 · 6th in the field
+
+Use of the platform · 15% of the total
+
+6.3
+
+ | 
+
+Mara 6 · Tomás 7 · Priya 6 · field median 6.8 · 5th in the field
+
+Execution · 15% of the total
+
+6.7
+
+ | 
+
+Mara 7 · Tomás 6 · Priya 7 · field median 7.0 · 5th in the field
+
+What the judges wrote
+
+“Clean, but the empty state needs the same care as the full one.”
+
+Mara Lindqvist, Design lead
+
+“Barcode lookup fails quietly with no network.”
+
+Tomás Reyes, Staff engineer
+
+“Real pain for small grocers. Narrow the first version to one shop.”
+
+Priya Anand, Product manager
+
+Strongest
+
+Practical value, 7.3
+
+Most room to grow
+
+Originality, 5.7
+
+See where everyone landed (https://neromtoobad.github.io/podium/results.html)
+
+---
+
+Each criterion is the mean of the judges' whole-number marks; the total is those means times the weights, times 10, rounded once at the end. Verification code 0F60FA8A-E02. Think a mark is wrong? Reply to judging@northwind-makers.org with this code.
