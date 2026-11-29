@@ -3,8 +3,8 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { ElementsError, formatDiagnostics, render, validate, outline } from "@hyper-elements/react";
 import { renderPdf } from "@hyper-elements/react/pdf";
 import { renderImage } from "@hyper-elements/react/image";
-import { emailClients } from "@hyper-elements/email-clients";
-import { score, type ResultsFile } from "./score";
+import { emailClients, renderInEmailClients } from "@hyper-elements/email-clients";
+import { money, ordinal, score, type ResultsFile } from "./score";
 import Announcement from "./templates/Announcement";
 import Scorecard from "./templates/Scorecard";
 import ResultsPage from "./templates/ResultsPage";
@@ -25,6 +25,8 @@ const fonts = [
 ];
 const plugins = [await emailClients()];
 let warnings = 0;
+const sends: string[][] = [["to", "subject", "html", "text"]];
+const csv = (row: string[]) => row.map((v) => (/[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v)).join(",");
 
 async function email(name: string, el: React.ReactElement) {
   const report = validate(el, { plugins });
@@ -41,8 +43,24 @@ try {
   await mkdir(`${out}/certificates`, { recursive: true });
   await mkdir(`${out}/cards`, { recursive: true });
 
+  const ev = results.file.event;
   await email("winners-email", <Announcement results={results} />);
-  for (const r of results.ranked) await email(`scorecards/${r.entry.id}-${slug(r.entry.project)}`, <Scorecard results={results} entry={r} />);
+  sends.push(["(all entrants and your list)", `${ev.name} results: ${results.ranked[0].entry.project} takes first`, "winners-email.html", "winners-email.txt"]);
+  for (const r of results.ranked) {
+    const name = `scorecards/${r.entry.id}-${slug(r.entry.project)}`;
+    await email(name, <Scorecard results={results} entry={r} />);
+    const placed = r.prize ? `${r.prize.title}, ${money(r.prize.amount, ev.currency)}` : `${ordinal(r.rank)} of ${results.fieldSize}`;
+    sends.push([r.entry.contact, `Your ${ev.name} scorecard: ${r.entry.project}, ${placed}`, `${name}.html`, `${name}.txt`]);
+  }
+  await writeFile(`${out}/send-list.csv`, sends.map(csv).join("\n") + "\n");
+
+  // How the emails look in classic Outlook, Outlook.com, Gmail and Apple Mail (light and dark): open in Chrome.
+  await mkdir(`${out}/previews`, { recursive: true });
+  const sample = results.ranked[Math.min(5, results.ranked.length - 1)];
+  for (const [label, el] of [["winners-email", <Announcement results={results} />], [`scorecard-${sample.entry.id}`, <Scorecard results={results} entry={sample} />]] as const) {
+    const { previews } = await renderInEmailClients(el, { dark: true });
+    for (const p of previews) await writeFile(`${out}/previews/${label}.${p.filename}`, p.html);
+  }
 
   const page = <ResultsPage results={results} />;
   await writeFile(`${out}/results.html`, (await render(page)).html);

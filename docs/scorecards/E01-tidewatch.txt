@@ -6,11 +6,11 @@ For Iris Kowal, Ben Adeyemi-Clarke (Saltmarsh). Here is how 3 judges marked your
 
 Weighted total
 
-80.0 / 100
+80.0/100
 
 Place
 
-1st of 8
+1st/8
 
 Criterion by criterion (out of 10)
 
@@ -53,6 +53,10 @@ Execution · 15% of the total
  | 
 
 Mara 8 · Tomás 8 · Priya 7 · field median 7.0 · 1st in the field
+
+Your margin
+
+You won by 4.0 points over Partsbin.
 
 What the judges wrote
 

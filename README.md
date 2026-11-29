@@ -19,6 +19,8 @@ Podium takes the judges' **raw marks** and works everything out once. Then the s
 | Public results page with the maths | `<Page>` → `render()` | `out/results.html` |
 | A certificate for each prize winner | `<Document>` → `renderPdf()` | `out/certificates/1-tidewatch.pdf` |
 | A share card for each prize winner | `<Canvas>` → `renderImage()` | `out/cards/1-tidewatch.png` |
+| Send list: who gets which email, with its subject line | (from the same results) | `out/send-list.csv` |
+| Each email as classic Outlook, Outlook.com, Gmail and Apple Mail (phone, dark) draw it | `renderInEmailClients()` | `out/previews/*.html` |
 
 Live results page from the sample file: **https://neromtoobad.github.io/podium/results.html**
 
@@ -27,6 +29,10 @@ Live results page from the sample file: **https://neromtoobad.github.io/podium/r
 | Winners email | Scorecard (6th of 8) |
 | --- | --- |
 | ![Winners email](shots/winners-email.png) | ![Scorecard email](shots/scorecard.png) |
+
+**The scorecard in classic Outlook, Gmail and Apple Mail on a phone**, from `renderInEmailClients()`. Each preview lists what that client removed: Outlook drops only `border-radius`. The bars and the dark block survive because they're table cells.
+
+![The scorecard in classic Outlook, Gmail and Apple Mail on an iPhone](shots/clients.png)
 
 **Results page**
 
@@ -42,6 +48,7 @@ Live results page from the sample file: **https://neromtoobad.github.io/podium/r
 - **Nothing is typed twice.** Each criterion is the mean of the judges' whole-number marks. The total is those means times the weights, times 10, rounded once at the end (`src/score.ts`).
 - **Ties are settled by the published rule, and it says so.** In the sample, Partsbin and Quietroom both score 76.0. Partsbin takes second on the first tiebreak, Practical value, 9.0 to 6.3. The email, the page and both scorecards print that sentence. They don't hide the tie.
 - **Every entrant learns something.** The scorecard shows each judge's mark on each criterion, the field median, where the entry ranked on that criterion, the judges' notes, its strongest and weakest criterion, and how far it was from the place above.
+- **Losing tells you what to fix.** Every scorecard below first place works out *what it would have taken*: the fewest extra judge marks, on each criterion, that would have passed the entry above. It doesn't use a formula for this. It re-adds the total with the extra marks, exactly as the real total was added. Fixit Ledger, 0.2 behind Greenline, learns that one more mark on Originality, Design quality or Practical value would have made it 5th. Loanword learns that no single criterion could have closed its 7.3-point gap. First place gets its winning margin instead.
 - **Disagreement is shown.** When judges are 4 or more points apart on a mark, the scorecard and the page say so.
 - **Certificates can be checked.** Each carries a code made from the SHA-256 of the results file plus the entry ID. The results page prints the full fingerprint, so if anyone edits the file, every code changes.
 - **A broken file is refused.** It won't build with a missing judge, a score outside 1–10, weights that don't add to 1, or more prizes than entries. `npm run check` names each problem:

@@ -6,11 +6,11 @@ For Hana Sato (Night Bus). Here is how 3 judges marked your entry, criterion by 
 
 Weighted total
 
-61.5 / 100
+61.5/100
 
 Place
 
-8th of 8
+8th/8
 
 4.5 points behind Shelfie in 7th.
 
@@ -55,6 +55,18 @@ Execution · 15% of the total
  | 
 
 Mara 6 · Tomás 5 · Priya 6 · field median 7.0 · 7th in the field
+
+What it would have taken
+
+4.5 points behind Shelfie in 7th. Here is the smallest change that would have closed it.
+
++6 marks on Practical value, from any of the judges (18 left below the maximum)
+
++7 marks on Design quality, from any of the judges (10 left below the maximum)
+
++10 marks on Use of the platform, from any of the judges (14 left below the maximum)
+
+Worked out by re-adding your total with the extra marks, exactly as the real one was added.
 
 What the judges wrote
 

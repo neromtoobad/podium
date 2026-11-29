@@ -6,11 +6,11 @@ For Lena Ortiz (Two Spoons). Here is how 3 judges marked your entry, criterion b
 
 Weighted total
 
-66.0 / 100
+66.0/100
 
 Place
 
-7th of 8
+7th/8
 
 1.5 points behind Fixit Ledger in 6th.
 
@@ -55,6 +55,18 @@ Execution · 15% of the total
  | 
 
 Mara 7 · Tomás 6 · Priya 7 · field median 7.0 · 5th in the field
+
+What it would have taken
+
+1.5 points behind Fixit Ledger in 6th. Here is the smallest change that would have closed it.
+
++2 marks on Originality, from any of the judges (13 left below the maximum)
+
++2 marks on Practical value, from any of the judges (8 left below the maximum)
+
++3 marks on Design quality, from any of the judges (9 left below the maximum)
+
+Worked out by re-adding your total with the extra marks, exactly as the real one was added.
 
 What the judges wrote
 
