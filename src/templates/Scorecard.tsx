@@ -22,15 +22,15 @@ export default function Scorecard({ results, entry }: { results: Results; entry:
       </Section>
 
       <Section style={{ padding: [12, 32] }}>
-        <Row style={{ backgroundColor: token("colors.card"), border: { top: `1px solid ${ink.rule}`, right: `1px solid ${ink.rule}`, bottom: `1px solid ${ink.rule}`, left: `6px solid ${medal(e.rank)}` }, gap: 0 }}>
+        <Row stackOnMobile={false} style={{ backgroundColor: token("colors.card"), border: { top: `1px solid ${ink.rule}`, right: `1px solid ${ink.rule}`, bottom: `1px solid ${ink.rule}`, left: `6px solid ${medal(e.rank)}` }, gap: 0 }}>
           <Column style={{ width: 8, backgroundColor: medal(e.rank) }}><Text style={{ fontSize: 1 }}>{" "}</Text></Column>
           <Column style={{ padding: [20, 22], gap: 2 }}>
             <Label>Weighted total</Label>
-            <Text style={{ fontFamily: mono, fontSize: 34, fontWeight: 600, lineHeight: 1.1 }}>{e.total.toFixed(1)}<Span style={{ fontSize: 14, color: ink.muted }}> / 100</Span></Text>
+            <Text style={{ fontFamily: mono, fontSize: 34, fontWeight: 600, lineHeight: 1.1, mobile: { fontSize: 26 } }}>{e.total.toFixed(1)}<Span style={{ fontSize: 13, color: ink.muted }}>/100</Span></Text>
           </Column>
           <Column style={{ padding: [20, 22], gap: 2 }}>
             <Label>Place</Label>
-            <Text style={{ fontFamily: mono, fontSize: 34, fontWeight: 600, lineHeight: 1.1 }}>{ordinal(e.rank)}<Span style={{ fontSize: 14, color: ink.muted }}> of {results.fieldSize}</Span></Text>
+            <Text style={{ fontFamily: mono, fontSize: 34, fontWeight: 600, lineHeight: 1.1, mobile: { fontSize: 26 } }}>{ordinal(e.rank)}<Span style={{ fontSize: 13, color: ink.muted }}>/{results.fieldSize}</Span></Text>
           </Column>
         </Row>
         {e.tieNote ? <Text style={{ fontSize: 13, fontStyle: "italic", padding: [8, 0, 0] }}>{e.tieNote}</Text> : null}
@@ -41,7 +41,7 @@ export default function Scorecard({ results, entry }: { results: Results; entry:
         <Label>Criterion by criterion (out of 10)</Label>
         {e.criteria.map((c) => (
           <Column key={c.criterion.id} style={{ gap: 6 }}>
-            <Row style={{ gap: 8 }}>
+            <Row stackOnMobile={false} style={{ gap: 8 }}>
               <Column><Text style={{ fontWeight: 700 }}>{c.criterion.label} <Span style={{ fontWeight: 400, color: ink.muted, fontSize: 13 }}>· {Math.round(c.criterion.weight * 100)}% of the total</Span></Text></Column>
               <Column style={{ width: 80 }}><Text style={{ fontFamily: mono, fontWeight: 600, textAlign: "right" }}>{c.mean.toFixed(1)}</Text></Column>
             </Row>
@@ -52,6 +52,36 @@ export default function Scorecard({ results, entry }: { results: Results; entry:
             </Text>
           </Column>
         ))}
+      </Section>
+
+      <Section style={{ padding: [16, 32], gap: 12 }}>
+        <Column style={{ backgroundColor: ink.ink, padding: 28, gap: 12 }}>
+          <Text style={{ fontFamily: mono, fontSize: 11, letterSpacing: 1, textTransform: "uppercase", color: ink.gold }}>{e.moveUp ? "What it would have taken" : "Your margin"}</Text>
+          {e.moveUp ? (
+            <>
+              <Text style={{ fontFamily: "'Instrument Serif', Georgia, serif", fontSize: 24, lineHeight: 1.25, color: ink.card }}>
+                {e.moveUp.gap === 0
+                  ? `You tied ${e.moveUp.above} on points. Here is the smallest change that would have put you ${ordinal(e.moveUp.place)} outright.`
+                  : `${e.moveUp.gap.toFixed(1)} points behind ${e.moveUp.above} in ${ordinal(e.moveUp.place)}. Here is the smallest change that would have closed it.`}
+              </Text>
+              {e.moveUp.options.length ? (
+                e.moveUp.options.slice(0, 3).map((o) => (
+                  <Text key={o.criterion.id} style={{ color: ink.card, fontSize: 14 }}>
+                    <Span style={{ fontFamily: mono, fontWeight: 600, color: ink.gold }}>+{o.marks} {o.marks === 1 ? "mark" : "marks"}</Span>{" "}
+                    on {o.criterion.label}, from any of the judges <Span style={{ color: "#a9a292" }}>({o.headroom} left below the maximum)</Span>
+                  </Text>
+                ))
+              ) : (
+                <Text style={{ color: ink.card, fontSize: 14 }}>No single criterion could have closed it: it would take better marks across several.</Text>
+              )}
+              <Text style={{ color: "#a9a292", fontSize: 12 }}>Worked out by re-adding your total with the extra marks, exactly as the real one was added.</Text>
+            </>
+          ) : (
+            <Text style={{ fontFamily: "'Instrument Serif', Georgia, serif", fontSize: 24, lineHeight: 1.25, color: ink.card }}>
+              You won by {e.margin!.toFixed(1)} points over {results.ranked[1]?.entry.project}.
+            </Text>
+          )}
+        </Column>
       </Section>
 
       <Section style={{ padding: [16, 32], gap: 12 }}>

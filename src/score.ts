@@ -35,6 +35,10 @@ export type Ranked = {
   strongest: CriterionResult;
   weakest: CriterionResult;
   code: string; // verification code printed on certificates
+  /** What it would have taken to pass the entry above: the fewest extra judge marks on each criterion that would do it. */
+  moveUp?: { above: string; place: number; gap: number; options: { criterion: Criterion; marks: number; headroom: number }[] };
+  /** For first place: the margin over second. */
+  margin?: number;
 };
 export type Results = { file: ResultsFile; ranked: Ranked[]; digest: string; fieldSize: number };
 
@@ -118,6 +122,23 @@ export function score(file: ResultsFile): Results {
       code: `${digest.slice(0, 8)}-${r.entry.id}`.toUpperCase(),
     };
   });
+  // What it would have taken: add k marks (spread over any judges, none past 10) to one criterion, re-add the total
+  // exactly as above, and find the smallest k that puts it strictly above the next entry up.
+  for (const r of ranked) {
+    const idx = r.rank - 1;
+    if (idx === 0) { r.margin = round1(r.total - (ranked[1]?.total ?? r.total)); continue; }
+    const above = ranked[idx - 1];
+    const sums = file.criteria.map((_, i) => file.judges.reduce((a, j) => a + file.scores[r.entry.id][j.id][i], 0));
+    const options = file.criteria.flatMap((criterion, i) => {
+      const headroom = file.judges.length * 10 - sums[i];
+      for (let k = 1; k <= headroom; k++) {
+        const t = round1(file.criteria.reduce((a, c, ci) => a + c.weight * ((sums[ci] + (ci === i ? k : 0)) / file.judges.length) * 10, 0));
+        if (t > above.total) return [{ criterion, marks: k, headroom }];
+      }
+      return [];
+    }).sort((a, b) => a.marks - b.marks);
+    r.moveUp = { above: above.entry.project, place: above.rank, gap: round1(above.total - r.total), options };
+  }
   return { file, ranked, digest, fieldSize: file.entries.length };
 }
 
