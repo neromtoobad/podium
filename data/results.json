@@ -1,0 +1,59 @@
+{
+  "event": {
+    "name": "Northwind Build Weekend 2026",
+    "organizer": "Northwind Makers",
+    "dates": "14–16 November 2026",
+    "announcedOn": "2026-11-29",
+    "resultsUrl": "https://neromtoobad.github.io/podium/results.html",
+    "contact": "judging@northwind-makers.org",
+    "currency": "USD"
+  },
+  "criteria": [
+    { "id": "originality", "label": "Originality", "weight": 0.25 },
+    { "id": "design", "label": "Design quality", "weight": 0.2 },
+    { "id": "value", "label": "Practical value", "weight": 0.25 },
+    { "id": "tech", "label": "Use of the platform", "weight": 0.15 },
+    { "id": "execution", "label": "Execution", "weight": 0.15 }
+  ],
+  "tiebreak": ["value", "originality"],
+  "prizes": [
+    { "place": 1, "title": "First place", "amount": 1000 },
+    { "place": 2, "title": "Second place", "amount": 500 },
+    { "place": 3, "title": "Third place", "amount": 250 }
+  ],
+  "judges": [
+    { "id": "ml", "name": "Mara Lindqvist", "role": "Design lead" },
+    { "id": "tr", "name": "Tomás Reyes", "role": "Staff engineer" },
+    { "id": "pa", "name": "Priya Anand", "role": "Product manager" }
+  ],
+  "entries": [
+    { "id": "E01", "project": "Tidewatch", "team": "Saltmarsh", "members": ["Iris Kowal", "Ben Adeyemi-Clarke"], "contact": "saltmarsh@example.org", "submittedAt": "2026-11-16T14:02:00Z" },
+    { "id": "E02", "project": "Shelfie", "team": "Two Spoons", "members": ["Lena Ortiz"], "contact": "twospoons@example.org", "submittedAt": "2026-11-16T15:40:00Z" },
+    { "id": "E03", "project": "Quietroom", "team": "Low Hum", "members": ["Noor Haddad", "Felix Brandt", "Sun Wei"], "contact": "lowhum@example.org", "submittedAt": "2026-11-16T11:15:00Z" },
+    { "id": "E04", "project": "Partsbin", "team": "Spare Change", "members": ["Owen Price", "Ana Lima"], "contact": "sparechange@example.org", "submittedAt": "2026-11-16T16:55:00Z" },
+    { "id": "E05", "project": "Commute Poems", "team": "Night Bus", "members": ["Hana Sato"], "contact": "nightbus@example.org", "submittedAt": "2026-11-16T09:30:00Z" },
+    { "id": "E06", "project": "Fixit Ledger", "team": "Wrench Club", "members": ["Marco Bellini", "Julia Novak"], "contact": "wrenchclub@example.org", "submittedAt": "2026-11-16T13:20:00Z" },
+    { "id": "E07", "project": "Greenline", "team": "Platform 9", "members": ["Theo Martin", "Aisha Rahman", "Kai Jensen"], "contact": "platform9@example.org", "submittedAt": "2026-11-16T17:48:00Z" },
+    { "id": "E08", "project": "Loanword", "team": "Kitchen Table", "members": ["Rosa Delgado"], "contact": "kitchentable@example.org", "submittedAt": "2026-11-16T12:05:00Z" }
+  ],
+  "scores": {
+    "E01": { "ml": [8, 9, 8, 7, 8], "tr": [7, 8, 9, 8, 8], "pa": [8, 8, 9, 7, 7] },
+    "E02": { "ml": [6, 8, 7, 6, 7], "tr": [5, 6, 7, 7, 6], "pa": [6, 7, 8, 6, 7] },
+    "E03": { "ml": [9, 9, 6, 7, 8], "tr": [9, 7, 6, 8, 7], "pa": [8, 8, 7, 7, 8] },
+    "E04": { "ml": [7, 7, 9, 8, 7], "tr": [6, 6, 9, 9, 7], "pa": [7, 7, 9, 8, 8] },
+    "E05": { "ml": [9, 7, 4, 5, 6], "tr": [8, 6, 3, 6, 5], "pa": [9, 7, 5, 5, 6] },
+    "E06": { "ml": [5, 6, 8, 7, 7], "tr": [5, 5, 8, 8, 8], "pa": [6, 6, 9, 7, 7] },
+    "E07": { "ml": [7, 8, 7, 6, 5], "tr": [6, 7, 8, 7, 4], "pa": [7, 8, 8, 6, 5] },
+    "E08": { "ml": [8, 7, 8, 6, 7], "tr": [4, 6, 7, 7, 6], "pa": [8, 7, 8, 6, 7] }
+  },
+  "notes": {
+    "E01": { "ml": "The tide chart reads at a glance. Best first screen of the weekend.", "tr": "Solid offline cache; the sync conflict case is handled, not ignored.", "pa": "Harbour masters would use this tomorrow." },
+    "E02": { "ml": "Clean, but the empty state needs the same care as the full one.", "tr": "Barcode lookup fails quietly with no network.", "pa": "Real pain for small grocers. Narrow the first version to one shop." },
+    "E03": { "ml": "A brave idea, beautifully paced.", "tr": "Audio engine is clever. Setup took me three tries.", "pa": "I'm not sure who pays for it yet." },
+    "E04": { "ml": "Plain looks, but every screen earns its place.", "tr": "The parts graph is the strongest use of the platform here.", "pa": "Repair cafés asked for exactly this." },
+    "E05": { "ml": "Lovely writing. I'd frame the output.", "tr": "Generation is slow and the queue drops jobs.", "pa": "Delightful, hard to see as a product." },
+    "E06": { "ml": "Needs a visual pass.", "tr": "Ledger maths is right to the cent; tested.", "pa": "Useful for any shared workshop." },
+    "E07": { "ml": "Map styling is strong.", "tr": "Crashed twice in the demo; the idea survives it.", "pa": "Council transport teams would pilot this." },
+    "E08": { "ml": "Warm, original take on language swaps.", "tr": "Works, but it's mostly a wrapper.", "pa": "Families with two languages at home will love it." }
+  }
+}

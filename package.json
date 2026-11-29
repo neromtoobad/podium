@@ -1,0 +1,23 @@
+{
+  "name": "podium",
+  "version": "1.0.0",
+  "description": "Hyper Elements template: one contest results file becomes the winners email, a scorecard for every entrant, the results page, PDF certificates and share cards.",
+  "scripts": {
+    "build": "tsx src/build.tsx",
+    "check": "tsx src/check.tsx"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@hyper-elements/email-clients": "^0.5.3",
+    "@hyper-elements/react": "^0.5.2",
+    "@react-pdf/renderer": "^4.9.2",
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "satori": "^0.33.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
