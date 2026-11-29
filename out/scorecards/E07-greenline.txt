@@ -1,0 +1,85 @@
+Scorecard · E07 · Northwind Build Weekend 2026
+
+GREENLINE, 5TH OF 8.
+
+For Theo Martin, Aisha Rahman, Kai Jensen (Platform 9). Here is how 3 judges marked your entry, criterion by criterion.
+
+Weighted total
+
+67.7 / 100
+
+Place
+
+5th of 8
+
+1.0 points behind Loanword in 4th.
+
+Criterion by criterion (out of 10)
+
+Originality · 25% of the total
+
+6.7
+
+ | 
+
+Mara 7 · Tomás 6 · Priya 7 · field median 6.7 · 4th in the field
+
+Design quality · 20% of the total
+
+7.7
+
+ | 
+
+Mara 8 · Tomás 7 · Priya 8 · field median 6.8 · 3rd in the field
+
+Practical value · 25% of the total
+
+7.7
+
+ | 
+
+Mara 7 · Tomás 8 · Priya 8 · field median 7.7 · 4th in the field
+
+Use of the platform · 15% of the total
+
+6.3
+
+ | 
+
+Mara 6 · Tomás 7 · Priya 6 · field median 6.8 · 5th in the field
+
+Execution · 15% of the total
+
+4.7
+
+ | 
+
+Mara 5 · Tomás 4 · Priya 5 · field median 7.0 · 8th in the field
+
+What the judges wrote
+
+“Map styling is strong.”
+
+Mara Lindqvist, Design lead
+
+“Crashed twice in the demo; the idea survives it.”
+
+Tomás Reyes, Staff engineer
+
+“Council transport teams would pilot this.”
+
+Priya Anand, Product manager
+
+Strongest
+
+Design quality, 7.7
+
+Most room to grow
+
+Execution, 4.7
+
+See where everyone landed (https://neromtoobad.github.io/podium/results.html)
+
+---
+
+Each criterion is the mean of the judges' whole-number marks; the total is those means times the weights, times 10, rounded once at the end. Verification code 0F60FA8A-E07. Think a mark is wrong? Reply to judging@northwind-makers.org with this code.

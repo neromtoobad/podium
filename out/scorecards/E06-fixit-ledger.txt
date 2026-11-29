@@ -1,0 +1,85 @@
+Scorecard · E06 · Northwind Build Weekend 2026
+
+FIXIT LEDGER, 6TH OF 8.
+
+For Marco Bellini, Julia Novak (Wrench Club). Here is how 3 judges marked your entry, criterion by criterion.
+
+Weighted total
+
+67.5 / 100
+
+Place
+
+6th of 8
+
+0.2 points behind Greenline in 5th.
+
+Criterion by criterion (out of 10)
+
+Originality · 25% of the total
+
+5.3
+
+ | 
+
+Mara 5 · Tomás 5 · Priya 6 · field median 6.7 · 8th in the field
+
+Design quality · 20% of the total
+
+5.7
+
+ | 
+
+Mara 6 · Tomás 5 · Priya 6 · field median 6.8 · 8th in the field
+
+Practical value · 25% of the total
+
+8.3
+
+ | 
+
+Mara 8 · Tomás 8 · Priya 9 · field median 7.7 · 3rd in the field
+
+Use of the platform · 15% of the total
+
+7.3
+
+ | 
+
+Mara 7 · Tomás 8 · Priya 7 · field median 6.8 · 2nd in the field
+
+Execution · 15% of the total
+
+7.3
+
+ | 
+
+Mara 7 · Tomás 8 · Priya 7 · field median 7.0 · 3rd in the field
+
+What the judges wrote
+
+“Needs a visual pass.”
+
+Mara Lindqvist, Design lead
+
+“Ledger maths is right to the cent; tested.”
+
+Tomás Reyes, Staff engineer
+
+“Useful for any shared workshop.”
+
+Priya Anand, Product manager
+
+Strongest
+
+Practical value, 8.3
+
+Most room to grow
+
+Originality, 5.3
+
+See where everyone landed (https://neromtoobad.github.io/podium/results.html)
+
+---
+
+Each criterion is the mean of the judges' whole-number marks; the total is those means times the weights, times 10, rounded once at the end. Verification code 0F60FA8A-E06. Think a mark is wrong? Reply to judging@northwind-makers.org with this code.

@@ -1,0 +1,68 @@
+Email 600px: background #f5f1e8
+  Section 600px
+    Text 536px "Northwind Makers · results · 2026-11-29"
+    Heading h1 536px "The Northwind Build Weekend 2026 results are in."
+    Text 536px "8 entries, 3 judges, 5 criteria and $1,750 in prizes. Every score below is the …"
+  Section 600px
+    Row 536px: 3 side by side, stacked on phones, background #fffdf7
+      Column 8px: background #b8892c
+        Text 8px
+      Column 411px
+        Text 371px "First place · $1,000"
+        Heading h2 371px "Tidewatch"
+        Text 371px "Saltmarsh: Iris Kowal, Ben Adeyemi-Clarke"
+      Column 110px
+        Text 70px "80.0"
+        Text 70px "of 100"
+    Row 536px: 3 side by side, stacked on phones, background #fffdf7
+      Column 8px: background #8d929b
+        Text 8px
+      Column 411px
+        Text 371px "Second place · $500"
+        Heading h2 371px "Partsbin"
+        Text 371px "Spare Change: Owen Price, Ana Lima"
+        Text 371px "Tied with Quietroom on 76.0; placed above it on Practical value (9.0 to 6.3)."
+      Column 110px
+        Text 70px "76.0"
+        Text 70px "of 100"
+    Row 536px: 3 side by side, stacked on phones, background #fffdf7
+      Column 8px: background #a3633b
+        Text 8px
+      Column 411px
+        Text 371px "Third place · $250"
+        Heading h2 371px "Quietroom"
+        Text 371px "Low Hum: Noor Haddad, Felix Brandt, Sun Wei"
+      Column 110px
+        Text 70px "76.0"
+        Text 70px "of 100"
+  Section 600px
+    Text 536px "The rest of the field"
+    Table 536px
+      TableRow 536px
+        TableCell 48px "4th"
+        TableCell 424px "Loanword · Kitchen Table"
+        TableCell 64px "68.7"
+      TableRow 536px
+        TableCell 48px "5th"
+        TableCell 424px "Greenline · Platform 9"
+        TableCell 64px "67.7"
+      TableRow 536px
+        TableCell 48px "6th"
+        TableCell 424px "Fixit Ledger · Wrench Club"
+        TableCell 64px "67.5"
+      TableRow 536px
+        TableCell 48px "7th"
+        TableCell 424px "Shelfie · Two Spoons"
+        TableCell 64px "66.0"
+      TableRow 536px
+        TableCell 48px "8th"
+        TableCell 424px "Commute Poems · Night Bus"
+        TableCell 64px "61.5"
+  Section 600px
+    Column 536px: background #fffdf7
+      Heading h3 478px "Every team gets its scorecard"
+      Text 478px "Each entrant gets a separate email with its own marks: every judge's score on e…"
+    Button: background #17150f "See the full results and the maths" → https://neromtoobad.github.io/podium/results.html
+  Section 600px
+    Divider 536px
+    Text 536px "Judged by Mara Lindqvist, Tomás Reyes, Priya Anand. Weights: Originality 25%, D…"
